@@ -1,1 +1,4 @@
-Welcome to the pissychan-front wiki!
+Добро пожаловать в Wiki Pissychan - фронтенда для движка имиджборды Pissykaka!
+
+Оглавление:
+- [Тест план (чеклист)](../Тест-план-(чеклист))
